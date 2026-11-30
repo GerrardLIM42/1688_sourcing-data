@@ -1,6 +1,53 @@
 {
   "items": [
     {
+      "id": "acc1526e-faf1-4589-b177-201e9e60145c",
+      "createdAt": 1796008734461,
+      "updatedAt": 1796008734461,
+      "name": "실리콘 양면 테이프",
+      "folder": "실리콘 양면 테이프",
+      "link": "https://detail.1688.com/offer/665876892903.html?spm=a26352.b28411319/2508.0.0&cosite=-&tracelog=p4p&_p_isad=1&clickid=bf2dfa6f35df4579ad2455b9818742c0&sessionid=60679adbca4e4f07ad968449a187a15f&sourceId=V1-db2822bea24bf2a7a300003802f1a440-S04",
+      "yearlySales": "100000",
+      "sellerName": "金华市欣澜胶带有限公司",
+      "sellerYears": "5",
+      "sellerRating": "5",
+      "sellerGrade": "실력플래그십점",
+      "image": "https://cbu01.alicdn.com/img/ibank/O1CN01Mx3b782HwWpzdUd6p_!!2213034249215-0-cib.jpg",
+      "category": "HOME",
+      "status": "검토중",
+      "isBundle": true,
+      "bundleQty": 3,
+      "cny": 2.93,
+      "rate": 280,
+      "importMode": "simple",
+      "duty": 8,
+      "vatOn": true,
+      "forwarding": 0,
+      "clearance": 0,
+      "coupangCat": "W|생활용품>생활잡화>생활테이프|홈 > 공구/셀프인테리어용품",
+      "feeManual": 11,
+      "channel": "rocket",
+      "promo": "none",
+      "rocketSize": "극소형 (50g 이하)",
+      "rocketFeeManual": 2500,
+      "marketShip": 0,
+      "sell": 8018,
+      "ad": 7,
+      "ret": 3,
+      "memo": "",
+      "options": [
+        {
+          "id": "de40a6cf-5a57-4215-b98a-84101e466357",
+          "name": "1mm, 3cm * 5m",
+          "cny": 2.93,
+          "sell": 8018,
+          "image": "https://cbu01.alicdn.com/img/ibank/O1CN01Mx3b782HwWpzdUd6p_!!2213034249215-0-cib.jpg",
+          "inputMode": "margin",
+          "savedMarginPct": 25
+        }
+      ]
+    },
+    {
       "id": "8ace11f1-bc13-4f66-8c80-95fc3f39be7d",
       "createdAt": 1796008447995,
       "updatedAt": 1796008447995,
