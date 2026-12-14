@@ -1,6 +1,53 @@
 {
   "items": [
     {
+      "id": "95fabdc1-1cb6-4b21-9c1f-3f4a24d8896d",
+      "createdAt": 1797254308651,
+      "updatedAt": 1797254308651,
+      "name": "이염방지시트",
+      "folder": "이염방지시트",
+      "link": "https://detail.1688.com/offer/641438316842.html?spm=a26352.b28411319/2508.0.0&cosite=-&tracelog=p4p&_p_isad=1&clickid=fd9c8bf9a3d4482c8274a440e6e9ac0d&sessionid=f71770b7eb3f481aaa4bcd79fc29790d&sourceId=V1-db2822bea24bf2a7a300003802f1a440-S04",
+      "yearlySales": "33000",
+      "sellerName": "东阳市淼森百货有限公司",
+      "sellerYears": "11",
+      "sellerRating": "4",
+      "sellerGrade": "",
+      "image": "https://cbu01.alicdn.com/img/ibank/O1CN01sZUT2B1hqjcdxAahj_!!2912294329-0-cib.jpg",
+      "category": "HOME",
+      "status": "검토중",
+      "isBundle": false,
+      "bundleQty": 2,
+      "cny": 10.84,
+      "rate": 280,
+      "importMode": "simple",
+      "duty": 8,
+      "vatOn": true,
+      "forwarding": 0,
+      "clearance": 0,
+      "coupangCat": "W|생활용품>세제>섬유유연제|하우스홀드 > 세제",
+      "feeManual": 11,
+      "channel": "rocket",
+      "promo": "none",
+      "rocketSize": "극소형 (50g 이하)",
+      "rocketFeeManual": 2500,
+      "marketShip": 0,
+      "sell": 8224,
+      "ad": 7,
+      "ret": 3,
+      "memo": "",
+      "options": [
+        {
+          "id": "6335df2d-a095-4ed3-9f81-b6506a769009",
+          "name": "11*28 200매",
+          "cny": 10.84,
+          "sell": 8224,
+          "image": "https://cbu01.alicdn.com/img/ibank/O1CN01sZUT2B1hqjcdxAahj_!!2912294329-0-cib.jpg",
+          "inputMode": "margin",
+          "savedMarginPct": 25
+        }
+      ]
+    },
+    {
       "id": "60fe0a1f-3603-44dd-b999-60741ae36f1f",
       "createdAt": 1797253468813,
       "updatedAt": 1797253468813,
