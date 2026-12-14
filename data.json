@@ -14895,7 +14895,7 @@
         }
       },
       "edits:이염방지시트": {
-        "t": 1797250782596,
+        "t": 1797250790033,
         "v": {
           "name": "이염방지시트",
           "monthly_search": 7260,
@@ -14940,10 +14940,10 @@
           "pricing": [
             {
               "sell_price": 6900,
-              "china_cost": 2.8,
-              "purchase_cost": 840,
-              "growth_cost": 3275,
-              "growth_tier": "s",
+              "china_cost": 4.33,
+              "purchase_cost": 1213,
+              "growth_cost": 2150,
+              "growth_tier": "xs",
               "fee_cat": "생활/주방",
               "wing_fee": "생활용품>세탁용품|홈 > 욕실용품",
               "coupang_fee": 759,
@@ -14952,8 +14952,8 @@
             },
             {
               "sell_price": 8148,
-              "china_cost": 5.6,
-              "purchase_cost": 1680,
+              "china_cost": 8.3,
+              "purchase_cost": 2324,
               "growth_cost": 2150,
               "growth_tier": "xs",
               "fee_cat": "생활/주방",
