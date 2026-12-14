@@ -14519,7 +14519,7 @@
         }
       },
       "notes:옷걸이": {
-        "t": 1795684221977,
+        "t": 1797254812385,
         "v": {
           "status": "관심",
           "memo": "",
@@ -14530,7 +14530,7 @@
             "2": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/44794560907105-6a19458a-6a74-4879-97bf-d7367caa016d.jpg"
           },
           "category": "HOME",
-          "starred": true,
+          "starred": false,
           "hidden": false
         }
       },
