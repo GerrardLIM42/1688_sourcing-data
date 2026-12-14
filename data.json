@@ -1,6 +1,53 @@
 {
   "items": [
     {
+      "id": "bf0ad05a-ed21-4862-a6e8-4c0b2c5cf99d",
+      "createdAt": 1797260319119,
+      "updatedAt": 1797260319119,
+      "name": "이염방지시트",
+      "folder": "이염방지시트",
+      "link": "https://detail.1688.com/offer/921380625766.html?spm=a26352.13672862.offerlist.1358.21015014jwvH6X&sortType=&pageId=&abBizDataType=cbuOffer&hotSaleSkuId=5963038075360&trace_log=normal&uuid=614365ef983047479104a0eeaa9705e6&sourceId=V1-db2822bea24bf2a7a300003802f1a440-S02",
+      "yearlySales": "",
+      "sellerName": "义乌市萱冰科技有限公司",
+      "sellerYears": "8",
+      "sellerRating": "",
+      "sellerGrade": "",
+      "image": "https://cbu01.alicdn.com/img/ibank/O1CN013i0zBG1GFBWcK0p1H_!!2204105050592-0-cib.jpg",
+      "category": "HOME",
+      "status": "검토중",
+      "isBundle": false,
+      "bundleQty": 2,
+      "cny": 14.8,
+      "rate": 280,
+      "importMode": "simple",
+      "duty": 8,
+      "vatOn": true,
+      "forwarding": 0,
+      "clearance": 0,
+      "coupangCat": "W|생활용품>세제>섬유유연제|하우스홀드 > 세제",
+      "feeManual": 11,
+      "channel": "rocket",
+      "promo": "none",
+      "rocketSize": "극소형 (50g 이하)",
+      "rocketFeeManual": 2500,
+      "marketShip": 0,
+      "sell": 10478,
+      "ad": 7,
+      "ret": 3,
+      "memo": "",
+      "options": [
+        {
+          "id": "4a606f12-4a7c-42bd-90f2-a4378331b5c0",
+          "name": "11*28 * 200매 한국 박스",
+          "cny": 14.8,
+          "sell": 10478,
+          "image": "https://cbu01.alicdn.com/img/ibank/O1CN013i0zBG1GFBWcK0p1H_!!2204105050592-0-cib.jpg",
+          "inputMode": "margin",
+          "savedMarginPct": 25
+        }
+      ]
+    },
+    {
       "id": "7adafd0d-0a65-4be7-bca0-bd49d6488fc5",
       "createdAt": 1797259916473,
       "updatedAt": 1797259916473,
