@@ -14353,13 +14353,14 @@
         }
       },
       "notes:이염방지시트": {
-        "t": 1797250700776,
+        "t": 1797250721242,
         "v": {
           "status": "관심",
           "memo": "",
           "imgUrls": {},
           "compImgUrls": {
-            "0": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/11/07/13/7/81e2b25c-833a-4fff-826a-7bb4f45b6f92.jpg"
+            "0": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/11/07/13/7/81e2b25c-833a-4fff-826a-7bb4f45b6f92.jpg",
+            "1": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/04/10/15/2/6b395e04-e78b-455f-bb7b-1ebb964f4a01.jpg"
           },
           "category": "HOME",
           "starred": false,
@@ -14892,7 +14893,7 @@
         }
       },
       "edits:이염방지시트": {
-        "t": 1797250708113,
+        "t": 1797250721597,
         "v": {
           "name": "이염방지시트",
           "monthly_search": 7260,
@@ -14907,10 +14908,12 @@
               "url": "https://www.coupang.com/vp/products/9174009521?itemId=27042240453&vendorItemId=94010686820&q=%EC%9D%B4%EC%97%BC%EB%B0%A9%EC%A7%80%EC%8B%9C%ED%8A%B8&searchId=5d9b15b98261490&sourceType=search&rank=4&itemsCount=60&searchRank=4&traceId=mxn8m0xw"
             },
             {
-              "name": "퍼플고릴라",
+              "name": "가성비가브랜드다 이염방지 세탁시트 화이트, 200개입, 1개",
               "sub": "100매",
-              "price": 9400,
+              "price": 7900,
               "views_28d": 29089,
+              "buyers_28d": 3000,
+              "reviews": 2757,
               "url": "https://www.coupang.com/vp/products/8966362296?itemId=28252574377&vendorItemId=95205936949&q=%EC%9D%B4%EC%97%BC%EB%B0%A9%EC%A7%80%EC%8B%9C%ED%8A%B8&searchId=5d9b15b98261490&sourceType=search&rank=2&itemsCount=60&searchRank=2&traceId=mxn8l8k3"
             },
             {
