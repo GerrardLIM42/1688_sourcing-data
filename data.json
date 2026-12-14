@@ -16398,7 +16398,7 @@
         }
       },
       "notes:custom-1794811712303-914": {
-        "t": 1794865440954,
+        "t": 1797254815536,
         "v": {
           "status": "관심",
           "memo": "",
@@ -16410,7 +16410,7 @@
             "3": "dsimg:1amg8201wr04pu14jr"
           },
           "category": "HOME",
-          "starred": true,
+          "starred": false,
           "hidden": false
         }
       },
