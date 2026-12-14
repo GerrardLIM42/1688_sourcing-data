@@ -14442,7 +14442,7 @@
         }
       },
       "notes:이염방지시트": {
-        "t": 1797250752563,
+        "t": 1797254822076,
         "v": {
           "status": "관심",
           "memo": "",
@@ -14454,7 +14454,7 @@
             "3": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2455349644484977-9e29b192-13a7-4597-ae1e-3bf6507cc4cf.jpg"
           },
           "category": "HOME",
-          "starred": false,
+          "starred": true,
           "hidden": true
         }
       },
