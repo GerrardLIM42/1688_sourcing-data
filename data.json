@@ -14783,6 +14783,27 @@
       "sourceUrl": "https://itemscout.io/keyword/4308",
       "updatedAt": "2026. 11. 28.",
       "memo": ""
+    },
+    "이염방지시트": {
+      "keyword": "이염방지시트",
+      "searchVolumeTotal": "6720",
+      "searchVolumePc": "",
+      "searchVolumeMobile": "",
+      "competitionCount": "2555",
+      "competitionScore": "0.37",
+      "competitionLevel": "아주좋음",
+      "productIndexLevel": "아주좋음",
+      "extras": [],
+      "rocketRatio": "50.00%",
+      "rocketRatioLevel": "보통",
+      "sellerRocketRatio": "31.94%",
+      "sellerRocketRatioLevel": "좋음",
+      "avgPrice": "12,774",
+      "avgReviewCount": "2137",
+      "seasonNote": "",
+      "sourceUrl": "https://itemscout.io/keyword/1686929",
+      "updatedAt": "2026. 12. 15.",
+      "memo": ""
     }
   },
   "hiddenFolders": [
@@ -14820,7 +14841,8 @@
     "양말",
     "발매트",
     "지팡이",
-    "옷걸이"
+    "옷걸이",
+    "바지걸이"
   ],
   "folderOrder": [],
   "dashboard": {
