@@ -3,7 +3,7 @@
     {
       "id": "9d793d9c-2a67-49ed-bc64-df83e8f64eb2",
       "createdAt": 1797262908222,
-      "updatedAt": 1797262908222,
+      "updatedAt": 1797262933002,
       "name": "이염방지시트",
       "folder": "이염방지시트",
       "link": "https://detail.1688.com/offer/531841265433.html?spm=a26352.13672862.offerlist.175.18fd7c04FwDzG3&sortType=&pageId=&abBizDataType=cbuOffer&trace_log=normal&uuid=9c7dc1d75d79471b99dd2fc3bfc03f37&skuId=6325212279518&sourceId=V1-db2822bea24bf2a7a300003802f1a440-S02",
@@ -12,7 +12,7 @@
       "sellerYears": "11",
       "sellerRating": "5",
       "sellerGrade": "실력플래그십점",
-      "image": "https://img.alicdn.com/imgextra/i2/O1CN01vPS4dX1YdboQ4A7pk_!!6000000003082-55-tps-15-8.svg",
+      "image": "https://zgc-custom-public.oss-cn-hangzhou.aliyuncs.com/external/aiplot/aigc/0/temp115845355632743666490eeb1-2593-4aaf-b69a-82202aeeff65.png",
       "category": "HOME",
       "status": "검토중",
       "isBundle": false,
@@ -41,7 +41,7 @@
           "name": "OEM 맞춤형 제작",
           "cny": 15,
           "sell": 10568,
-          "image": "https://img.alicdn.com/imgextra/i2/O1CN01vPS4dX1YdboQ4A7pk_!!6000000003082-55-tps-15-8.svg",
+          "image": "https://zgc-custom-public.oss-cn-hangzhou.aliyuncs.com/external/aiplot/aigc/0/temp115845355632743666490eeb1-2593-4aaf-b69a-82202aeeff65.png",
           "inputMode": "margin",
           "savedMarginPct": 25
         }
