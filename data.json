@@ -14895,7 +14895,7 @@
         }
       },
       "edits:이염방지시트": {
-        "t": 1797250790033,
+        "t": 1797250805289,
         "v": {
           "name": "이염방지시트",
           "monthly_search": 7260,
@@ -14952,8 +14952,8 @@
             },
             {
               "sell_price": 8148,
-              "china_cost": 8.3,
-              "purchase_cost": 2324,
+              "china_cost": 10.14,
+              "purchase_cost": 2839,
               "growth_cost": 2150,
               "growth_tier": "xs",
               "fee_cat": "생활/주방",
