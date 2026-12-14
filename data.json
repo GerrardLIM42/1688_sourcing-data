@@ -14442,12 +14442,17 @@
         }
       },
       "notes:이염방지시트": {
-        "t": 1794810490156,
+        "t": 1797250752563,
         "v": {
           "status": "관심",
           "memo": "",
           "imgUrls": {},
-          "compImgUrls": {},
+          "compImgUrls": {
+            "0": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/11/07/13/7/81e2b25c-833a-4fff-826a-7bb4f45b6f92.jpg",
+            "1": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/04/10/15/2/6b395e04-e78b-455f-bb7b-1ebb964f4a01.jpg",
+            "2": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/352863641192746-6d11717a-50c7-4749-8d75-dacfff1d8b0e.jpg",
+            "3": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2455349644484977-9e29b192-13a7-4597-ae1e-3bf6507cc4cf.jpg"
+          },
           "category": "HOME",
           "starred": false,
           "hidden": true
@@ -14979,56 +14984,70 @@
         }
       },
       "edits:이염방지시트": {
-        "t": 1794819112999,
+        "t": 1797250805289,
         "v": {
           "name": "이염방지시트",
           "monthly_search": 7260,
           "competitors": [
             {
-              "name": "엔더",
+              "name": "엔더 오래쓰는 이염방지 세탁시트, 220개입, 1개",
               "sub": "220매",
-              "price": 6800,
-              "views_28d": 20832
+              "price": 6900,
+              "views_28d": 20832,
+              "buyers_28d": 2000,
+              "reviews": 3311,
+              "url": "https://www.coupang.com/vp/products/9174009521?itemId=27042240453&vendorItemId=94010686820&q=%EC%9D%B4%EC%97%BC%EB%B0%A9%EC%A7%80%EC%8B%9C%ED%8A%B8&searchId=5d9b15b98261490&sourceType=search&rank=4&itemsCount=60&searchRank=4&traceId=mxn8m0xw"
             },
             {
-              "name": "퍼플고릴라",
+              "name": "가성비가브랜드다 이염방지 세탁시트 화이트, 200개입, 1개",
               "sub": "100매",
-              "price": 9400,
-              "views_28d": 29089
+              "price": 7900,
+              "views_28d": 29089,
+              "buyers_28d": 3000,
+              "reviews": 2757,
+              "url": "https://www.coupang.com/vp/products/8966362296?itemId=28252574377&vendorItemId=95205936949&q=%EC%9D%B4%EC%97%BC%EB%B0%A9%EC%A7%80%EC%8B%9C%ED%8A%B8&searchId=5d9b15b98261490&sourceType=search&rank=2&itemsCount=60&searchRank=2&traceId=mxn8l8k3"
             },
             {
-              "name": "닥터베크만",
+              "name": "고릴라랩 2배 더 빵빵해진 이염방지 뚱시트, 100매입, 1개",
               "sub": "50개",
-              "price": 16500,
-              "views_28d": 24022
+              "price": 8800,
+              "views_28d": 24022,
+              "buyers_28d": 2000,
+              "reviews": 8561,
+              "url": "https://www.coupang.com/vp/products/7549652625?itemId=19865307776&vendorItemId=92083428979&pickType=COU_PICK&q=%EC%9D%B4%EC%97%BC%EB%B0%A9%EC%A7%80%EC%8B%9C%ED%8A%B8&searchId=5d9b15b98261490&sourceType=search&rank=5&itemsCount=60&searchRank=5&traceId=mxn8m9cn"
             },
             {
-              "name": "코멧 홈",
+              "name": "코멧 홈 이염방지 세탁시트 200매, 200개입, 1개",
               "sub": "200매",
               "price": 8990,
-              "views_28d": null
+              "views_28d": null,
+              "buyers_28d": 10000,
+              "reviews": 19552,
+              "url": "https://www.coupang.com/vp/products/7755865565?itemId=20903368185&vendorItemId=87970386676&pickType=COU_PICK&q=%EC%9D%B4%EC%97%BC%EB%B0%A9%EC%A7%80%EC%8B%9C%ED%8A%B8&searchId=5d9b15b98261490&sourceType=search&rank=0&itemsCount=60&searchRank=0&traceId=mxn8ok3d"
             }
           ],
           "pricing": [
             {
-              "sell_price": 4900,
-              "china_cost": 2.8,
-              "purchase_cost": 840,
-              "growth_cost": 2050,
+              "sell_price": 6900,
+              "china_cost": 4.33,
+              "purchase_cost": 1213,
+              "growth_cost": 2150,
               "growth_tier": "xs",
               "fee_cat": "생활/주방",
-              "coupang_fee": 539,
+              "wing_fee": "생활용품>세탁용품|홈 > 욕실용품",
+              "coupang_fee": 759,
               "sell_auto": false,
               "fee_auto": true
             },
             {
-              "sell_price": 6900,
-              "china_cost": 5.6,
-              "purchase_cost": 1680,
+              "sell_price": 8148,
+              "china_cost": 10.14,
+              "purchase_cost": 2839,
               "growth_cost": 2150,
               "growth_tier": "xs",
               "fee_cat": "생활/주방",
-              "coupang_fee": 759,
+              "wing_fee": "생활용품>세탁용품|홈 > 욕실용품",
+              "coupang_fee": 896,
               "sell_auto": false,
               "fee_auto": true
             }
