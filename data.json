@@ -14353,7 +14353,7 @@
         }
       },
       "notes:이염방지시트": {
-        "t": 1797250738478,
+        "t": 1797250752563,
         "v": {
           "status": "관심",
           "memo": "",
@@ -14361,7 +14361,8 @@
           "compImgUrls": {
             "0": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/11/07/13/7/81e2b25c-833a-4fff-826a-7bb4f45b6f92.jpg",
             "1": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2026/04/10/15/2/6b395e04-e78b-455f-bb7b-1ebb964f4a01.jpg",
-            "2": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/352863641192746-6d11717a-50c7-4749-8d75-dacfff1d8b0e.jpg"
+            "2": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/352863641192746-6d11717a-50c7-4749-8d75-dacfff1d8b0e.jpg",
+            "3": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2455349644484977-9e29b192-13a7-4597-ae1e-3bf6507cc4cf.jpg"
           },
           "category": "HOME",
           "starred": false,
@@ -14894,7 +14895,7 @@
         }
       },
       "edits:이염방지시트": {
-        "t": 1797250740457,
+        "t": 1797250752925,
         "v": {
           "name": "이염방지시트",
           "monthly_search": 7260,
@@ -14927,10 +14928,12 @@
               "url": "https://www.coupang.com/vp/products/7549652625?itemId=19865307776&vendorItemId=92083428979&pickType=COU_PICK&q=%EC%9D%B4%EC%97%BC%EB%B0%A9%EC%A7%80%EC%8B%9C%ED%8A%B8&searchId=5d9b15b98261490&sourceType=search&rank=5&itemsCount=60&searchRank=5&traceId=mxn8m9cn"
             },
             {
-              "name": "코멧 홈",
+              "name": "코멧 홈 이염방지 세탁시트 200매, 200개입, 1개",
               "sub": "200매",
               "price": 8990,
               "views_28d": null,
+              "buyers_28d": 10000,
+              "reviews": 19552,
               "url": "https://www.coupang.com/vp/products/7755865565?itemId=20903368185&vendorItemId=87970386676&pickType=COU_PICK&q=%EC%9D%B4%EC%97%BC%EB%B0%A9%EC%A7%80%EC%8B%9C%ED%8A%B8&searchId=5d9b15b98261490&sourceType=search&rank=0&itemsCount=60&searchRank=0&traceId=mxn8ok3d"
             }
           ],
