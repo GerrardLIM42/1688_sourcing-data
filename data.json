@@ -1,6 +1,53 @@
 {
   "items": [
     {
+      "id": "0cb5ca0b-f579-411c-9229-f87b422f534c",
+      "createdAt": 1797258980648,
+      "updatedAt": 1797258980648,
+      "name": "이염방지시트",
+      "folder": "이염방지시트",
+      "link": "https://detail.1688.com/offer/1103017479393.html?_t=1797258867789&spm=a2615.7691456/2506.co_0_0_wangpu_score_0_0_0_0_0_0_0000_0.0",
+      "yearlySales": "",
+      "sellerName": "嘉兴市亦淳日用品有限公司",
+      "sellerYears": "3",
+      "sellerRating": "",
+      "sellerGrade": "실력공장",
+      "image": "https://cbu01.alicdn.com/img/ibank/O1CN01VApfYmQQrpG1chua_!!2217095138960-0-cib.jpg",
+      "category": "HOME",
+      "status": "검토중",
+      "isBundle": false,
+      "bundleQty": 2,
+      "cny": 10,
+      "rate": 280,
+      "importMode": "simple",
+      "duty": 8,
+      "vatOn": true,
+      "forwarding": 0,
+      "clearance": 0,
+      "coupangCat": "W|생활용품>세제>섬유유연제|하우스홀드 > 세제",
+      "feeManual": 11,
+      "channel": "rocket",
+      "promo": "none",
+      "rocketSize": "극소형 (50g 이하)",
+      "rocketFeeManual": 2500,
+      "marketShip": 0,
+      "sell": 7848,
+      "ad": 7,
+      "ret": 3,
+      "memo": "",
+      "options": [
+        {
+          "id": "02483558-99fa-429b-8e84-1d8669a518fe",
+          "name": "11*28 OEM 맞춤 제작",
+          "cny": 10,
+          "sell": 7848,
+          "image": "https://cbu01.alicdn.com/img/ibank/O1CN01VApfYmQQrpG1chua_!!2217095138960-0-cib.jpg",
+          "inputMode": "margin",
+          "savedMarginPct": 25
+        }
+      ]
+    },
+    {
       "id": "ef75dd21-addb-41a7-94ce-8d2c885b190f",
       "createdAt": 1797255888777,
       "updatedAt": 1797255888777,
