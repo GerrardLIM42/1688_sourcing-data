@@ -1,53 +1,6 @@
 {
   "items": [
     {
-      "id": "319f43cd-cec3-4d75-b23d-b6818cb9eb96",
-      "createdAt": 1797255363686,
-      "updatedAt": 1797255363686,
-      "name": "이염방지시트",
-      "folder": "이염방지시트",
-      "link": "https://detail.1688.com/offer/868446902249.html?_t=1797255251230&spm=a2615.7691456/2506.co_0_0_wangpu_score_0_0_0_0_0_0_0000_0.0",
-      "yearlySales": "1100",
-      "sellerName": "广州市卡西亚化妆用具有限公司",
-      "sellerYears": "14",
-      "sellerRating": "4",
-      "sellerGrade": "실력공장",
-      "image": "https://cbu01.alicdn.com/img/ibank/O1CN01gwnX5m1SzEhyOOHDk_!!2201249092317-0-cib.jpg",
-      "category": "HOME",
-      "status": "검토중",
-      "isBundle": false,
-      "bundleQty": 2,
-      "cny": 7.2,
-      "rate": 280,
-      "importMode": "simple",
-      "duty": 8,
-      "vatOn": true,
-      "forwarding": 0,
-      "clearance": 0,
-      "coupangCat": "W|생활용품>세제>섬유유연제|하우스홀드 > 세제",
-      "feeManual": 11,
-      "channel": "rocket",
-      "promo": "none",
-      "rocketSize": "극소형 (50g 이하)",
-      "rocketFeeManual": 2500,
-      "marketShip": 0,
-      "sell": 6594,
-      "ad": 7,
-      "ret": 3,
-      "memo": "",
-      "options": [
-        {
-          "id": "a7a3395e-c4a8-4698-81f4-bb9cea85c78f",
-          "name": "주문 제작 연락해볼것",
-          "cny": 7.2,
-          "sell": 6594,
-          "image": "https://cbu01.alicdn.com/img/ibank/O1CN01gwnX5m1SzEhyOOHDk_!!2201249092317-0-cib.jpg",
-          "inputMode": "margin",
-          "savedMarginPct": 25
-        }
-      ]
-    },
-    {
       "id": "ff9354d3-3533-4b12-9a1e-20a5ef0204a8",
       "createdAt": 1797254747890,
       "updatedAt": 1797254747890,
