@@ -14353,12 +14353,14 @@
         }
       },
       "notes:이염방지시트": {
-        "t": 1794810490156,
+        "t": 1797250700776,
         "v": {
           "status": "관심",
           "memo": "",
           "imgUrls": {},
-          "compImgUrls": {},
+          "compImgUrls": {
+            "0": "https://thumbnail.coupangcdn.com/thumbnails/remote/640x640ex/image/retail/images/2025/11/07/13/7/81e2b25c-833a-4fff-826a-7bb4f45b6f92.jpg"
+          },
           "category": "HOME",
           "starred": false,
           "hidden": true
@@ -14890,13 +14892,13 @@
         }
       },
       "edits:이염방지시트": {
-        "t": 1797250687431,
+        "t": 1797250701144,
         "v": {
           "name": "이염방지시트",
           "monthly_search": 7260,
           "competitors": [
             {
-              "name": "엔더",
+              "name": "엔더 오래쓰는 이염방지 세탁시트, 220개입, 1개",
               "sub": "220매",
               "price": 6900,
               "views_28d": 20832,
@@ -14934,7 +14936,7 @@
               "growth_cost": 2050,
               "growth_tier": "xs",
               "fee_cat": "생활/주방",
-              "wing_fee": "",
+              "wing_fee": "생활용품>세탁용품|홈 > 욕실용품",
               "coupang_fee": 539,
               "sell_auto": false,
               "fee_auto": true
@@ -14946,7 +14948,7 @@
               "growth_cost": 2150,
               "growth_tier": "xs",
               "fee_cat": "생활/주방",
-              "wing_fee": "",
+              "wing_fee": "생활용품>세탁용품|홈 > 욕실용품",
               "coupang_fee": 759,
               "sell_auto": false,
               "fee_auto": true
